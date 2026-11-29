@@ -125,7 +125,7 @@ shumoskill/
 - 官方講評全文和優秀論文原件體積大、版權屬於原作者，不隨儲存庫分發。
 - AI 生成的公式、程式碼、事實和引用必須由團隊複核；按 2026 規定，用了 AI 需要在參考文獻前宣告，並提交 `AI工具使用详情.pdf`。
 
-## 致謝與許可證
+## 致謝與授權條款
 
 - 工作流骨架：[handsomeZR-netizen/mathmodel-skill](https://github.com/handsomeZR-netizen/mathmodel-skill)（MIT）
 - 演算法模板：[Lupynow/math-modeling-skills](https://github.com/Lupynow/math-modeling-skills)（MIT）
